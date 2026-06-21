@@ -17,6 +17,12 @@ It is intended as a basic computer vision project for learning visual tracking, 
 * Reset feature points with the `r` key
 * Exit with the `q` key
 
+##Environment
+
+OS	Windows
+CPU	Intel Core i5
+Memory	8GB RAM
+
 ## Technologies
 
 * Python
